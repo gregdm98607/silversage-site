@@ -11,7 +11,7 @@ interface Props {
 
 const {
   title = 'Silver Sage Media',
-  description = 'Publishing stories rooted in the American West. Building tools for creative businesses. Preserving the histories that make us who we are.',
+  description = 'Silver Sage Media is an independent publisher in Camas, Washington: novels of the American West, family history workbooks, and the Encyclopedia of Emery County.',
 } = Astro.props;
 ---
 
@@ -32,6 +32,7 @@ const {
     <link rel="icon" href="/favicon.ico" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
     <title>{title}</title>
   </head>
   <body>

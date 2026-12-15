@@ -2,81 +2,76 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Silver Sage Media — Publishing, Technology, Family History"
-        description="Silver Sage Media is a Camas, Washington creative studio — publishing books rooted in the American West, building tools for creative businesses, and preserving family histories.">
+<Layout title="Silver Sage Media — Books, Family History, and Western Stories"
+        description="Silver Sage Media is an independent publisher in Camas, Washington. Home of The Lund Covenant, the Operation Granny Files family history workbooks, and the Encyclopedia of Emery County.">
 
-  <!-- Hero -->
   <div class="hero">
     <h1>Silver Sage Media</h1>
-    <p class="tagline">Publishing stories rooted in the American West. Building tools for creative businesses. Preserving the histories that make us who we are.</p>
-    <a href="/books/" class="btn btn-white">Explore Our Books</a>
+    <p class="tagline">An independent publisher in Camas, Washington. Novels of the American West, family history workbooks for homeschool families and adult researchers, and a free encyclopedia of one Utah county.</p>
+    <a href="/books/" class="btn btn-white">See the Books</a>
   </div>
 
-  <!-- Our Brands -->
   <section>
-    <p class="section-label">Our Brands</p>
-    <h2>Three Arms, One Mission</h2>
-    <p class="section-intro">Silver Sage Media brings together publishing, technology, and family history under one roof — each brand serving a distinct audience, all sharing a commitment to stories that matter.</p>
-
+    <p class="section-label">What We Publish</p>
+    <h2>Three Lines, One Place</h2>
+    <p class="section-intro">Most of what we make starts in Emery County, Utah, where Greg Maxfield grew up: its families, its records and its stories.</p>
     <div class="grid-3">
       <div class="card">
-        <h3>Silver Sage Books</h3>
-        <p class="sans">Literary fiction and nonfiction rooted in the landscapes and people of the American West. From dust-jacket to doorstep.</p>
-        <a href="/books/">Browse the catalog &rarr;</a>
+        <h3>Fiction</h3>
+        <p class="sans">Literary novels set in the American West, written by Greg Maxfield. <em>The Lund Covenant</em> is out in paperback, hardcover and Kindle. <em>Winter Fire, Summer Ash</em> is running now as a free serial.</p>
+        <a href="https://www.gregmaxfield.com">Visit gregmaxfield.com &rarr;</a>
       </div>
       <div class="card">
         <h3>Operation Granny Files</h3>
-        <p class="sans">Family history research, genealogy tools, and community workshops. Unlocking the stories hiding in your family tree.</p>
-        <a href="https://operationgrannyfiles.com">Visit OGF &rarr;</a>
+        <p class="sans">Family history workbooks for homeschool learners from grade 3 through high school, research kits for adult family historians, and a free newsletter.</p>
+        <a href="https://operationgrannyfiles.com">Visit Operation Granny Files &rarr;</a>
       </div>
       <div class="card">
-        <h3>Conduital</h3>
-        <p class="sans">Technology strategy and digital media for creative businesses. AI consulting, technical writing, and systems that scale.</p>
-        <a href="https://conduital.com">Visit Conduital &rarr;</a>
+        <h3>Encyclopedia of Emery County</h3>
+        <p class="sans">A free online reference to the history, people, places and land of Emery County, Utah, built from original records and cited sources.</p>
+        <a href="https://emeryencyclopedia.com">Visit the Encyclopedia &rarr;</a>
       </div>
     </div>
   </section>
 
-  <!-- Featured Titles -->
   <section>
-    <p class="section-label">Featured Titles</p>
-    <h2>From Our Catalog</h2>
+    <p class="section-label">Featured</p>
+    <h2>From the Catalog</h2>
     <div class="grid-3">
       <div class="book-card">
-        <div class="book-cover">[ TLC Cover Image ]</div>
+        <div class="book-cover"><img src="/images/tlc-cover.webp" alt="Cover of The Lund Covenant by Greg Maxfield" width="600" height="900" loading="lazy" /></div>
         <div class="book-info">
           <h3>The Lund Covenant</h3>
           <p class="author">Greg Maxfield</p>
-          <p>A novel of the contemporary American West — landscape, memory, and the ties that hold us to place.</p>
+          <p>A literary novel of the American West, set in Emery County, Utah. Paperback, hardcover and Kindle.</p>
+          <p style="margin-top:1rem;"><a href="https://www.gregmaxfield.com/the-lund-covenant" class="btn btn-primary" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Get the Book &rarr;</a></p>
         </div>
       </div>
       <div class="book-card">
-        <div class="book-cover">[ TUP Cover Image ]</div>
+        <div class="book-cover"><span>A serial novel · Tuesdays &amp; Fridays</span></div>
         <div class="book-info">
-          <h3>The Unfolding Plot</h3>
+          <h3>Winter Fire, Summer Ash</h3>
           <p class="author">Greg Maxfield</p>
-          <p>The next chapter in the Silver Sage Books catalog. Currently in development.</p>
+          <p>A new Emery County novel told by two narrators, published free on Substack, a chapter every Tuesday and Friday.</p>
+          <p style="margin-top:1rem;"><a href="https://gregmaxfield.substack.com/p/winter-fire-summer-ash-serial-novel" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.85rem;">Start Reading &rarr;</a></p>
         </div>
       </div>
       <div class="book-card">
-        <div class="book-cover">[ Future Title ]</div>
+        <div class="book-cover"><img src="/images/ogf-workbook-1.webp" alt="Cover of an Operation Granny Files homeschool workbook" width="600" height="777" loading="lazy" /></div>
         <div class="book-info">
-          <h3>Coming Soon</h3>
-          <p class="author">Silver Sage Books</p>
-          <p>More titles on the way. Subscribe to the newsletter for release announcements.</p>
+          <h3>Operation Granny Files Workbooks</h3>
+          <p class="author">Greg Maxfield</p>
+          <p>Five family history workbooks, from first interviews in grade 3 to evidence and proof in high school. Paperback or printable PDF.</p>
+          <p style="margin-top:1rem;"><a href="https://www.gregmaxfield.com/workbooks" class="btn btn-outline" style="padding:0.5rem 1.2rem;font-size:0.85rem;">See the Workbooks &rarr;</a></p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Newsletter CTA -->
   <div class="newsletter-box">
-    <h2>Stay in the Loop</h2>
-    <p class="sans">New releases, behind-the-scenes updates, and stories from the sagebrush. Delivered to your inbox — no spam, just substance.</p>
-    <div class="email-form">
-      <input type="email" placeholder="your@email.com" />
-      <button>Subscribe</button>
-    </div>
+    <h2>Follow Along</h2>
+    <p class="sans">Our newsletters are free. Pick the one that fits: fiction and new chapters, or family history.</p>
+    <p style="margin-top:1.5rem;"><a href="/newsletter/" class="btn btn-primary">Choose a Newsletter</a></p>
   </div>
 
 </Layout>
